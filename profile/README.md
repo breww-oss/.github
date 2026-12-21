@@ -10,15 +10,16 @@ Like most software companies, we depend on a lot of open source. Some of the pac
 - **Maintain them in the open**, with normal issues, PRs, and releases
 - **Hand maintainership back** to the original authors if they ever want it, or merge upstream if development resumes
 
-This org is where that maintenance work lives, kept separate from our main product repos so it can have its own contribution process, its own CI, and its own life independent of our internal engineering setup.
+This org is where that maintenance work lives.
 
 ## What's here
 
 Forks of open source packages (Python and npm, mostly) that we depend on in production and have taken on active maintenance of. Each repo README explains its relationship to the original upstream project, what's changed, and how to contribute.
 
-## What's coming
+## What's available
 
-We're also planning to open source some of our own tooling built at Breww - things we think are useful beyond our own stack. More on that as it lands.
+- 🌱 **[django-deferred-migrations](https://github.com/breww-oss/django-deferred-migrations)** - Build from the ground up by us. Deploy-safe Django migrations for PostgreSQL. Destructive schema changes (dropping a column or table, tightening a column to NOT NULL, reshaping a column) ship in one pull request and one deploy, and old code keeps working while the new release rolls out.
+- 🍴 **[django-opensearchpy](https://github.com/breww-oss/django-opensearchpy)** - Forked upon django-elasticsearch-dsl, with bug fixes, HA improvements and targeting OpenSearch instead of Elasticsearch.
 
 ## Contributing
 
